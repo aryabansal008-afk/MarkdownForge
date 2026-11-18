@@ -143,7 +143,7 @@ If a source file is inside a subfolder, the program maintains the same folder st
 
 ## Conclusion
 
-MarkdownForge is a small Java project that combines file handling, text processing, and Object-Oriented Programming.
+MarkdownForge is a small Java project that combines file handling, text processing, and Object-Oriented Programming
 
 Working on this project helped me understand how interfaces, classes, collections, and file streams can work together in a real application. It also demonstrates how dividing a program into smaller components makes the code easier to understand, maintain, and extend.
 
