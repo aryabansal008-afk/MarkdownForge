@@ -2,9 +2,9 @@
 
 ## About the Project
 
-MarkdownForge is a simple Static Site Generator built using Java. It takes Markdown (`.md`) files from a folder, converts their content into HTML, and saves the generated pages in a separate `dist` folder.
+MarkdownForge is a simple Static Site Generator built using Java. It takes Markdown (`.md`) files from a folder, converts their content into HTML and saves the generated pages in a separate `dist` folder.
 
-The main purpose of this project is to demonstrate how Object-Oriented Programming concepts can be used to build a practical application. Instead of writing all the logic in one place, the program uses different classes to handle Markdown elements such as headings, paragraphs, and bold text.
+The main purpose of this project is to demonstrate how Object-Oriented Programming concepts can be used to build a practical application. Instead of writing all the logic in one place, the program uses different classes to handle Markdown elements such as headings, paragraphs and bold text.
 
 The application also supports multiple Markdown files, including files inside subfolders.
 
