@@ -91,7 +91,7 @@ This is a **simple** Java project.
 It converts Markdown files into HTML.
 ```
 
-The program converts this into:
+The program converts this into
 
 ```html
 <h1>Welcome to MarkdownForge</h1>
