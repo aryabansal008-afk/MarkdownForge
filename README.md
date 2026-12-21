@@ -17,7 +17,7 @@ The application also supports multiple Markdown files, including files inside su
 - Adds a basic HTML layout and CSS styling to every page.
 - Processes Markdown files from subfolders.
 - Automatically creates a `dist` folder for generated HTML files.
-- Handles invalid folder paths and file-related errors.
+- Handles invalid folder paths and file related errors.
 
 ## Project Structure
 
